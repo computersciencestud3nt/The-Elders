@@ -1,0 +1,28 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Maps/TestEnvironment.umap",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Inputs/Mapping_Player.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Inputs/Input_movement.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Player/BP_PlayerChar.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Inputs/Input_Interact.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Inputs/Input_Jump.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Inputs/Input_Look.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Player/Bp_PlayerCont.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Player/BP_GameMode.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Interfaces/Interface_Interact.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Interactables/Interact.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Interactables/BP_CollectiblePickUp.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Interactables/BP_PhysicsPickup.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Interactables/Gold.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Interactables/AnimatedInteractables/Door_BP.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Enemy/Turret/BP_Proyectile.uasset",
+				"C:/Users/jhonr/OneDrive/Documents/Unreal Projects/MyProject3/Content/Enemy/Turret/BP_turret.uasset"
+			]
+		}
+	]
+}
