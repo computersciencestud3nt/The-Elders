@@ -1,0 +1,23 @@
+# Unreal Engine 5
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.suo
+*.user
+*.opendb
+*.VC.db
+*.log
+*.tmp
+*.bak
+*.cache
+*.pdb
+
+# Keep configs and source
+status.uproject
+
+# LFS tracking for assets
+*.uasset filter=lfs diff=lfs merge=lfs -text
+*.umap filter=lfs diff=lfs merge=lfs -text
+
